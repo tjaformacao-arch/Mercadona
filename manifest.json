@@ -1,0 +1,48 @@
+{
+  "workbook": "Dados.xlsx",
+  "sheets": {
+    "Almeirim": "Almeirim",
+    "Póvoa de Varzim": "Póvoa de Varzim"
+  },
+  "firstDataRow": 2,
+  "columns": {
+    "number": "A",
+    "name": "B",
+    "locality": "C",
+    "address": "D",
+    "coordinates": "E",
+    "waitingLink": "F",
+    "storeLink": "G",
+    "notes": "H",
+    "contact": "I",
+    "photo1": "J",
+    "photo2": "K",
+    "video1": "J",
+    "video2": "K"
+  },
+  "assetsBasePath": "",
+  "photoFolder": "Fotos",
+  "photoPattern": "{number}.{index}",
+  "photoExtensions": [
+    "",
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".webp",
+    ".gif",
+    ".avif",
+    ".JPG",
+    ".JPEG",
+    ".PNG",
+    ".WEBP",
+    ".GIF"
+  ],
+  "columnsBySheet": {
+    "Póvoa de Varzim": {
+      "notes": "",
+      "contact": "H",
+      "video1": "K",
+      "video2": "L"
+    }
+  }
+}
